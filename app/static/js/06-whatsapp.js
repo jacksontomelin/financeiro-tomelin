@@ -98,7 +98,7 @@ async function viewWhatsapp(v) {
           <div><h3>Conectar ao gateway</h3><small>O servidor que liga o sistema ao seu WhatsApp</small></div></div>
         <label class="wz-campo"><span class="wz-campo-ic">${_WZ_IC.link}</span>
           <span class="wz-campo-tx"><small>Endereço do gateway</small>
-          <input id="wa-url" value="${esc(st.gateway || "https://zap.unicontroller.com.br")}" placeholder="https://zap.unicontroller.com.br" autocomplete="off"></span></label>
+          <input id="wa-url" value="${esc(st.gateway || "https://zap.unificadosistemas.com.br")}" placeholder="https://zap.unificadosistemas.com.br" autocomplete="off"></span></label>
         <label class="wz-campo"><span class="wz-campo-ic">${_WZ_IC.chave}</span>
           <span class="wz-campo-tx"><small>Chave de API ${st.chave_resumo ? `<em>atual: ${esc(st.chave_resumo)}</em>` : ""}</small>
           <input id="wa-chave" type="password" autocomplete="off" placeholder="${st.chave_configurada ? "Já salva. Deixe em branco para manter" : "Cole a chave gerada no painel do gateway"}"></span></label>

@@ -11,7 +11,7 @@ from .config import settings
 DEFS = [
     # ---- WhatsApp ----
     ("WHATSAPP_ATIVO",           "Ativar envio de mensagens pelo WhatsApp",                          "false"),
-    ("WHATSAPP_API_URL",         "URL do gateway WhatsApp (ex.: https://zap.unicontroller.com.br)",  ""),
+    ("WHATSAPP_API_URL",         "URL do gateway WhatsApp (ex.: https://zap.unificadosistemas.com.br)",  ""),
     ("WHATSAPP_API_TOKEN",       "Chave de API do gateway (painel do WhatsApp → API Keys)",           ""),
     ("WHATSAPP_GRUPO",           "JID do grupo de controle (escolha na tela WhatsApp)",               ""),
     ("WHATSAPP_ENDPOINT_ENVIAR", "Endpoint de envio da API v1 (padrão /api/v1/enviar)",               "/api/v1/enviar"),

@@ -86,7 +86,7 @@ def _pagina(conteudo: str, cor: str = "#305C74", cor2: str = "#082D51", titulo: 
   .rodape{{text-align:center;font-size:11.5px;color:#94A3B8;padding:0 20px 18px}}
   .rodape b{{color:#45586B}}
 </style></head><body><div class="card">{conteudo}
-<div class="rodape">Tomelin Gestão Financeira · Criado pela <b>UniController</b> · Dev <b>Jackson Tomelin</b></div>
+<div class="rodape">Tomelin Gestão Financeira · Criado pela <b>Unificado Sistemas</b> · Dev <b>Jackson Tomelin</b></div>
 </div></body></html>""")
 
 

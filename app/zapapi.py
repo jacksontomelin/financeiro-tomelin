@@ -1,5 +1,5 @@
 """
-Cliente da API pública v1 do gateway WhatsApp Jackson (zap.unicontroller.com.br).
+Cliente da API pública v1 do gateway WhatsApp Jackson (zap.unificadosistemas.com.br).
 
 Autenticação: header  X-API-Key: <chave>   (ou Authorization: Bearer <chave>)
 A chave é gerada no painel do gateway → API Keys.

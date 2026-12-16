@@ -553,7 +553,7 @@ async def testar_url(req: Request):
         "debug_url": f"{base}/api/whatsapp/webhook/debug",
         "host": host,
         "proto": proto,
-        "instrucao": "Copie 'webhook_url' e cadastre no painel zap.unicontroller.com.br → Webhooks com evento 'Mensagem recebida'",
+        "instrucao": "Copie 'webhook_url' e cadastre no painel zap.unificadosistemas.com.br → Webhooks com evento 'Mensagem recebida'",
     }
 
 

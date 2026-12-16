@@ -1,6 +1,6 @@
 """
 Integração WhatsApp: Tomelin Gestão Financeira.
-Gateway: whatsapp.jackson (zap.unicontroller.com.br) via Baileys 6.7.
+Gateway: whatsapp.jackson (zap.unificadosistemas.com.br) via Baileys 6.7.
 Payload de envio: POST {grupo, mensagem} com Authorization Bearer.
 
 NOVOS COMANDOS v2:

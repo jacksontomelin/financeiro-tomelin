@@ -20,7 +20,7 @@ class Settings(BaseSettings):
     ADMIN_SENHA: str = "tomelin123"
 
     # ---- Integração WhatsApp (padrão whatsapp.jackson / Sentinela) ----
-    # Gateway Baileys do whatsapp.jackson (ex.: https://zap.unicontroller.com.br)
+    # Gateway Baileys do whatsapp.jackson (ex.: https://zap.unificadosistemas.com.br)
     WHATSAPP_API_URL: str = ""
     WHATSAPP_API_TOKEN: str = ""
     # Grupo de controle financeiro (id "...@g.us" OU nome exato do grupo)
@@ -41,7 +41,7 @@ class Settings(BaseSettings):
 
     # ---- FIPEConsulta (tecnologia própria): valor automático dos veículos ----
     FIPE_ATIVO: bool = False
-    FIPE_API_URL: str = ""                       # ex.: https://fipe.unicontroller.com.br
+    FIPE_API_URL: str = ""                       # ex.: https://fipe.unificadosistemas.com.br
     FIPE_API_TOKEN: str = ""                     # Bearer, se exigido
     # Template do caminho de consulta. {codigo} é substituído pelo código FIPE do veículo.
     FIPE_ENDPOINT: str = "/api/fipe/{codigo}"

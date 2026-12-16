@@ -1,8 +1,8 @@
 # Tomelin Gestão Financeira
 
-> Criado pela **UniController** · Dev **Jackson Tomelin**
+> Criado pela **Unificado Sistemas** · Dev **Jackson Tomelin**
 
-Sistema de gestão financeira **self-hosted**, sem dependências de serviços pagos ou APIs externas de IA. Backend em **FastAPI + PostgreSQL**, frontend em **JavaScript puro (PWA)** — instala como app no celular e roda no computador. Gráficos SVG desenhados à mão, no estilo visual do ecossistema UniController, com as cores da marca Tomelin (azul-marinho, dourado e verde).
+Sistema de gestão financeira **self-hosted**, sem dependências de serviços pagos ou APIs externas de IA. Backend em **FastAPI + PostgreSQL**, frontend em **JavaScript puro (PWA)** — instala como app no celular e roda no computador. Gráficos SVG desenhados à mão, no estilo visual do ecossistema Unificado Sistemas, com as cores da marca Tomelin (azul-marinho, dourado e verde).
 
 ---
 
@@ -27,7 +27,7 @@ No `.env` (ou variáveis do Coolify):
 | Variável | Para que serve |
 |---|---|
 | `FIPE_ATIVO` | `true` para ligar a consulta automática |
-| `FIPE_API_URL` | URL da sua API FIPEConsulta (ex.: `https://fipe.unicontroller.com.br`) |
+| `FIPE_API_URL` | URL da sua API FIPEConsulta (ex.: `https://fipe.unificadosistemas.com.br`) |
 | `FIPE_API_TOKEN` | token Bearer, se a API exigir |
 | `FIPE_ENDPOINT` | caminho da consulta; `{codigo}` é trocado pelo código do veículo (padrão `/api/fipe/{codigo}`) |
 
@@ -60,12 +60,12 @@ admin@tomelin.com.br  /  tomelin123
 
 > **Recibo automático:** toda vez que uma conta é marcada como paga (na baixa, ou já criada como paga), o sistema envia o **recibo** para o grupo do WhatsApp automaticamente. Controle pela variável `RECIBO_WHATSAPP_AUTO` (`true`/`false`); precisa do WhatsApp ativo (`WHATSAPP_ATIVO=true`).
 
-Não embute Baileys — reaproveita o **seu gateway** (o mesmo do `whatsapp.jackson` / `zap.unicontroller.com.br`). Configure:
+Não embute Baileys — reaproveita o **seu gateway** (o mesmo do `whatsapp.jackson` / `zap.unificadosistemas.com.br`). Configure:
 
 | Variável | Para que serve |
 |---|---|
 | `WHATSAPP_ATIVO` | `true` para ligar o envio |
-| `WHATSAPP_API_URL` | URL base do gateway (ex.: `https://zap.unicontroller.com.br`) |
+| `WHATSAPP_API_URL` | URL base do gateway (ex.: `https://zap.unificadosistemas.com.br`) |
 | `WHATSAPP_ENDPOINT_ENVIAR` | rota de envio no gateway (padrão `/api/enviar`) |
 | `WHATSAPP_API_TOKEN` | token Bearer, se o gateway exigir |
 | `WHATSAPP_GRUPO` | id/nome do grupo de controle |
@@ -122,4 +122,4 @@ docker-compose.yml
 ```
 
 ---
-Feito para o ecossistema UniController — *Unindo tudo. Controlando tudo.*
+Feito para o ecossistema Unificado Sistemas — *Unindo tudo. Controlando tudo.*

@@ -413,7 +413,7 @@ function _ultimoAcesso() {
 const CFG_GRUPOS = [
   {
     titulo: "WhatsApp", ic: "whatsapp", cor: "i-green",
-    desc: "Configure o gateway WhatsApp (zap.unicontroller.com.br) e os alertas automáticos.",
+    desc: "Configure o gateway WhatsApp (zap.unificadosistemas.com.br) e os alertas automáticos.",
     chaves: ["WHATSAPP_ATIVO","WHATSAPP_API_URL","WHATSAPP_API_TOKEN","WHATSAPP_GRUPO","WHATSAPP_ENDPOINT_ENVIAR","RECIBO_WHATSAPP_AUTO","WHATSAPP_ESCUTA"],
   },
   {

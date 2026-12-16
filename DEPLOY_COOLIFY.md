@@ -31,7 +31,7 @@ nano .env  # ou seu editor preferido
 | `SECRET_KEY` | `troque...` | **GERE** com: `python3 -c "import secrets; print(secrets.token_urlsafe(32))"` |
 | `ADMIN_SENHA` | `tomelin123` | **MUDE** para senha do login inicial |
 | `WHATSAPP_ATIVO` | `false` | Deixe `false` se não usar, ou `true` + configure URL/token |
-| `WHATSAPP_API_URL` | vazio | Se usar: `https://zap.unicontroller.com.br` (seu gateway) |
+| `WHATSAPP_API_URL` | vazio | Se usar: `https://zap.unificadosistemas.com.br` (seu gateway) |
 | `FIPE_ATIVO` | `false` | Deixe `false` ou `true` + configure sua API FIPE |
 
 ## Passo 3: Subir os containers
@@ -70,11 +70,11 @@ Acesse `https://seu-dominio` e faça login com:
 
 Para receber alertas de vencimentos, recibos automáticos e fechamento do dia no WhatsApp:
 
-1. Tenha um **gateway WhatsApp** rodando (ex.: seu UniZap em `zap.unicontroller.com.br`)
+1. Tenha um **gateway WhatsApp** rodando (ex.: seu UniZap em `zap.unificadosistemas.com.br`)
 2. No `.env`, configure:
    ```
    WHATSAPP_ATIVO=true
-   WHATSAPP_API_URL=https://zap.unicontroller.com.br
+   WHATSAPP_API_URL=https://zap.unificadosistemas.com.br
    WHATSAPP_API_TOKEN=seu_bearer_token_aqui
    WHATSAPP_GRUPO=120363123456789@g.us  # ou nome do grupo
    ```
@@ -87,7 +87,7 @@ Se usar sua API **FIPEConsulta**:
 1. No `.env`:
    ```
    FIPE_ATIVO=true
-   FIPE_API_URL=https://fipe.unicontroller.com.br
+   FIPE_API_URL=https://fipe.unificadosistemas.com.br
    FIPE_API_TOKEN=seu_token_aqui
    FIPE_ENDPOINT=/api/fipe/{codigo}
    ```
